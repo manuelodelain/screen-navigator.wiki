@@ -13,6 +13,9 @@ Available options:
 - `properties`: `object` key-values pairs to initialize the screen when he is shown
 - `canDispose`: `boolean` indicates if the screen can be disposed. 
 By default `false` if `screen` is already an instance and `true` if it's a class.
+- `events`: `object` key-values pairs to initialize events handlers when the screen is initialized.
+The key is a string representing the event name.
+The value is the event handler (function).
 
 
 #### `getItem(id)`
